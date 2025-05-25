@@ -1,1 +1,2 @@
 Welcome to the Nast wiki!
+A homepage is the starting point of a website, typically the first page a visitor sees when they enter the site's address. It's considered the "front door" of a website, offering an overview of the site's content and guiding visitors to other sections. Homepages often include key information, helpful links, visuals, and engaging content
